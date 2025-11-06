@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="so">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panda | Website.COM</title>
+    <link rel="stylesheet" href="websit.css">
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* General Colors */
+        :root {
+            --main-color: #4CAF50;
+            --dark: #1c1c1c;
+            --light: #f9f9f9;
+        }
+
+        /* Header */
+        header {
+            background: var(--dark);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 60px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+
+
+        .logo {
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--main-color);
+        }
+
+        body {
+            background-color: #b3a4a4;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                url('https://images.unsplash.com/photo-1508264165352-258859e62245?auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            max-width: 600px;
+
+        }
+
+        .btn {
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: var(--main-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #3b9141;
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 60px;
+            text-align: center;
+            background-color: #7b88ff;
+
+        }
+
+        .about {
+
+
+
+            background: var(--light);
+            color: #333;
+            background-color: #a39191;
+        }
+
+
+
+
+        .contact {
+            background: var(--light);
+            color: #333;
+            background-color: #99bfc9;
+
+        }
+
+        /* Projects */
+        .project-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .project-card:hover {
+            transform: scale(1.05);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        /*--VIDEOS--*/
+
+        .videos-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+
+        }
+
+        .video-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .video-card:hover {
+            transform: scale(1.05);
+        }
+
+        .video-card video {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+
+        /* Skills */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            text-align: center;
+
+        }
+
+        .skill-card {
+            background: #b3aeae;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        h2 {
+            text-align: center;
+            margin: 30px;
+
+        }
+
+
+        .skill-name {
+            margin-bottom: 1rem;
+            font-weight: bold;
+            color: #000000;
+        }
+
+        .progress-bar {
+            background: #dfdada;
+            border-radius: 10px;
+            overflow: hidden;
+            height: 20px;
+        }
+
+        .progress-fill {
+            background: #a1a0e0;
+            width: 0%;
+            height: 100%;
+            text-align: right;
+            padding-right: 5px;
+            line-height: 20px;
+            color: #111;
+            font-weight: bold;
+            transition: width 2s ease;
+        }
+
+
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .hero h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header>
+        <div class="logo">🐼 PANDA</div>
+        <nav>
+            <ul>
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT ME</a></li>
+                <li><a href="#projects">PROJECTS</a></li>
+                <li><a href="#skills">SKILLS</a></li>
+                <li><a href="#contact">CONTECT-US</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h1>Ku soo dhowow Website-ka Panda</h1>
+        <p>Naqshadeeye & Hal-abuur jecel tignoolajiyada iyo farshaxanka.</p>
+        <a href="#projects" class="btn">look my jobs</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>ABOUT ME</h2><BR></BR>
+
+        <p>Waxaan ahay Panda — qof xiiseeya web design, sawir-qaadis, iyo hal-abuurka dijitaalka. <BR></BR>
+            Waxaan jecelahay inaan abuuro waxyaabo qurux badan oo dadka farxad geliya. <BR></BR>
+            Hadafkeygu waa inaan keeno naqshad casri ah oo fudud.</p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2>PROJECTS</h2>
+        <div class="project-container">
+            <div class="project-card">
+                <img src="https://images.pexels.com/photos/6424586/pexels-photo-6424586.jpeg" alt="Project 1">
+
+                <h3>WEBSIT DEVELOPER</h3>
+                <p>Naqshad casri ah oo loo sameeyay shirkad cusub.</p>
+                <a href="#dawo">dawo</a>
+            </div>
+            
+            <div class="project-card">
+                <img src="https://images.pexels.com/photos/257904/pexels-photo-257904.jpeg" alt="Project 3">
+                <h3>VIDEO EDITER</h3>
+                <p>video editer gacanta ka xiran.</p>
+                <a href="#.dawo">dawo</a>
+            </div>
+            <div class="project-card">
+                <img src="https://images.pexels.com/photos/108148/pexels-photo-108148.jpeg" alt="Project 3">
+                <h3>PHOTO-GRAPHER</h3>
+                <p>photo-grapher gacan macaan.</p>
+                <a href="#dawo.">dawo</a>
+            </div>
+            <div class="project-card">
+                <img src="https://images.pexels.com/photos/577585/pexels-photo-577585.jpeg" alt="Project 3">
+                <h3>GAME DEVLOPER</h3>
+                <p>game devloper gacantu ufadhido.</p>
+                <a href="#dawo,">dawo</a>
+            </div>
+            <div class="project-card">
+                <img src="https://i.pinimg.com/736x/7f/bb/08/7fbb08dc8494539a101a70a3d6355d48.jpg" alt="Project 3">
+                <h3>SERVER DEVLOPER</h3>
+                <p>server devloper 1 year exp.</p>
+                <a href="#dawo..">dawo</a>
+            </div>
+            <div class="project-card">
+                <img src="https://i.pinimg.com/736x/e4/ae/02/e4ae021b07501b6856c8aa76e420a8a6.jpg" alt="Project 3">
+                <h3>BOT DEVLOPER</h3>
+                <p>game devloper gacantu ufadhido.</p>
+                <a href="#daawo.">dawo</a>
+            </div>
+        </div>
+    </section>
+
+    <!--SKILLS-->
+
+    <saction id="skills" class="skills">
+        <h2>MY SKILLS</h2>
+        <div class="skills-container">
+            <div class="skill-card">
+                <div class="skill-name">Web Developer</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" data-percent="90">0%</div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-name">Game Developer</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" data-percent="85">0%</div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-name">Discord Server Developer</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" data-percent="80">0%</div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-name">Bot Developer</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" data-percent="90">0%</div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-name">Video Editor </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" data-percent="85">0%</div>
+                </div>
+            </div>
+            <div class="skill-card">
+                <div class="skill-name">Photographer</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" data-percent="95">0%</div>
+                </div>
+            </div>
+            
+        </div>
+        </section>
+
+        <!--videos-->
+
+        <section>
+            <h2>VIDEOS</h2>
+            <div class="videos-container">
+                <div class="video-card">
+
+                    <video src="videos/web div.mp4" type="video/mp4" width="300px" controls id="dawo"
+                        class="videos"></video>
+
+                    <h3>WEBSIT DEVELOPER</h3>
+
+                </div>
+                
+                <div class="video-card">
+
+                    <video src="VIDEOS/video etiter.mp4" type="video/mp4" width="300px" controls
+                        id=".dawo" class="videos"></video>
+
+                    <h3>VIDEO EDITER</h3>
+
+                </div>
+                <div class="video-card">
+
+                    <video src="videos/photographer.mp4" type="video/mp4" width="300px" controls id="dawo."
+                        class="vidoes"></video>
+
+                    <h3>PHOTOGRAPHER</h3>
+
+                </div>
+                <div class="video-card">
+
+                    <video src="videos/cawin.mp4" type="video/mp4" width="300px" controls id="dawo,"
+                        class="vidoes"></video>
+
+                    <h3>GAME DEVELOPER</h3>
+
+                </div>
+                <div class="video-card">
+
+                    <video src="videos/cawin.mp4" type="video/mp4" width="300px" controls id="dawo.."
+                        class="videos"></video>
+
+                    <h3>SERVER DEVELOPER</h3>
+
+                </div>
+                <div class="video-card">
+
+                    <video src="videos/discord bot dev.htm.mp4" type="video/mp4" width="300px" controls id="daawo."
+                        class="vidoes"></video>
+
+                    <h3>BOT DEVELOPER</h3>
+
+                </div>
+
+            </div>
+        </section>
+
+
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2>CONTECT-ME</h2><br>
+            <p>Waxaad ila soo xiriiri kartaa email ahaan:<br>
+                <a href="realpanda2025@gmail.com">pandapanda2025@gmail.com</a>
+            </p>
+            <p>Ama raac baraha bulshada hoos ku qoran 👇</p>
+            <div class="socials">
+                <a href="#">🐦 Twitte</a>
+                <a href="https://www.tiktok.com/@reallpanda6?is_from_webapp=1&sender_device=pc">📸 TIKTOK</a>
+                <a href="#">💼 DISCORD</a>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2025 Panda | Dhamaan xuquuqdu way xafidan tahay.</p>
+        </footer>
+        <script>
+            // Animate skill bars on scroll
+            const skills = document.querySelectorAll('.progress-fill');
+            const options = { threshold: 0.5 };
+
+            const fillSkill = (entry) => {
+                const bar = entry.target;
+                const percent = bar.getAttribute('data-percent');
+                bar.style.width = percent + '%';
+                let count = 0;
+                const interval = setInterval(() => {
+                    if (count < percent) {
+                        count++;
+                        bar.textContent = count + '%';
+                    } else clearInterval(interval);
+                }, 15);
+            }
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) fillSkill(entry);
+                });
+            }, options);
+
+            skills.forEach(skill => observer.observe(skill));
+
+        </script>
+
+
+
+</body>
+
+</html>
